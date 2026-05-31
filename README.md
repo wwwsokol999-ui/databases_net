@@ -70,3 +70,5 @@
 - department_types → departments (1:N)
 - branches → employees (1:N)
 - employees → projects (M:N через employee_projects)
+
+![databeses](databeses.png)
